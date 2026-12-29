@@ -1,0 +1,16 @@
+target
+logs
+index
+assets
+repo
+
+.git
+
+# Intellij project files
+*.iml
+*.ipr
+*.iws
+.idea/*
+
+# Mac system files
+.DS_Store
